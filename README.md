@@ -49,8 +49,7 @@ Brain-Tumor-Segmentation/
 | Recall | 0.8414 | **0.8981** |
 | Accuracy | 0.9966 | **0.9976** |
 
-The latest evaluation shows improved segmentation performance
-with the Class-Weighted U-Net compared with the Baseline U-Net.
+The evaluation shows improved segmentation performance with the Class-Weighted U-Net compared with the Baseline U-Net.
 
 ## Conclusion
 The project implements and evaluates baseline and class-weighted U-Net models for brain tumor segmentation. The experimental results provide a comparison of their segmentation performance and demonstrate the investigation of class weighting for imbalanced MRI segmentation data.
