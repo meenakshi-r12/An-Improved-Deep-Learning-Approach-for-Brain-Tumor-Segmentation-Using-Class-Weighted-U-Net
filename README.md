@@ -65,3 +65,8 @@ Saveetha Engineering College
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
+## Research Paper
+
+The research paper associated with this project is available here:
+
+[View Research Paper](An Improved Deep Learning Approach for Brain Tumor Segmentation Using Class-Weighted U-Net.pdf)
